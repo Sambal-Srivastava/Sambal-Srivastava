@@ -13,6 +13,15 @@
   <a href="mailto:sambalsrivastava@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
+<p>
+  <img src="https://img.shields.io/badge/Experience-~9%20years-3ddc84?style=flat-square&labelColor=0d1117" alt="Experience"/>
+  <img src="https://img.shields.io/badge/Apps%20shipped-25%2B-3cc8ff?style=flat-square&labelColor=0d1117" alt="Apps shipped"/>
+  <img src="https://img.shields.io/badge/Downloads-5M%2B-8b7cff?style=flat-square&labelColor=0d1117" alt="Downloads"/>
+  <img src="https://img.shields.io/badge/Tap%20to%20Pay-94M%20users-ff7ab2?style=flat-square&labelColor=0d1117" alt="Tap to Pay reach"/>
+  <img src="https://img.shields.io/badge/Agentic%20AI-~4x%20faster-ffb86b?style=flat-square&labelColor=0d1117" alt="Agentic AI"/>
+  <img src="https://komarev.com/ghpvc/?username=Sambal-Srivastava&label=Profile%20views&color=3ddc84&style=flat-square" alt="Profile views"/>
+</p>
+
 </div>
 
 ### 👋 About me
@@ -77,6 +86,15 @@ object Sambal : MobileEngineer {
 | [**DogApp**](https://github.com/Sambal-Srivastava/DogApp) | Clean Architecture, Kotlin Flows and an LruCache-backed image history |
 | [**OpenFabricExercise**](https://github.com/Sambal-Srivastava/OpenFabricExercise) | Generates and verifies random HMAC keys |
 | [**ComposeBasics**](https://github.com/Sambal-Srivastava/ComposeBasics) | Type-safe navigation in Jetpack Compose |
+
+### 📊 GitHub activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sambal-Srivastava&theme=tokyonight" width="100%" alt="Contribution chart"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sambal-Srivastava&theme=tokyonight&hide_border=true&background=0D1117&ring=3DDC84&fire=3DDC84&currStreakLabel=3DDC84&disable_animations=true" alt="GitHub streak"/>
+</p>
 
 ### 💼 Experience
 
