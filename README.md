@@ -95,6 +95,13 @@ object Sambal : MobileEngineer {
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Sambal-Srivastava&theme=tokyonight&hide_border=true&background=0D1117&ring=3DDC84&fire=3DDC84&currStreakLabel=3DDC84&disable_animations=true" alt="GitHub streak"/>
 </p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sambal-Srivastava/Sambal-Srivastava/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sambal-Srivastava/Sambal-Srivastava/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/Sambal-Srivastava/Sambal-Srivastava/output/github-snake-dark.svg" alt="Snake eating my contribution graph" width="100%"/>
+  </picture>
+</p>
 
 ### 💼 Experience
 
